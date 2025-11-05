@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2025-11-05",
+        "category": "Travel",
+        "amount": 5000.0,
+        "description": "Travel Expense"
+    },
+    {
+        "date": "2025-11-02",
+        "category": "Shopping",
+        "amount": 3000.0,
+        "description": "nill"
+    },
+    {
+        "date": "2025-11-03",
+        "category": "Bills",
+        "amount": 4000.0,
+        "description": "no"
+    }
+]
