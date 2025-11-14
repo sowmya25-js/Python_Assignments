@@ -1,0 +1,15 @@
+101, Ravi Kumar, Sales, 4.5
+102, Meena Sharma, HR, 3.8
+103, Arjun Patel, Finance, 4.9
+104, Priya Das, Sales, Five
+bad-data, Missing, Wrong, data
+105, Nisha Rao, HR, 2.9
+106, , Finance, 3.5
+107, Suresh Iyer, Sales, 5.1
+108, Karan Mehta, IT, 4.2
+109, Anil Singh, IT, 3.0
+110, Leena Paul, Finance, 4.4
+111, Rahul Verma, HR, abc
+112, Pooja Nair, Sales, 1.2
+113, , , 4.0
+114, Swati Gupta, Marketing, 4.7

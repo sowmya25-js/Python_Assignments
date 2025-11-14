@@ -1,0 +1,12 @@
+Total Valid Employees: 9
+Average Ratings by Department:
+Sales: 2.85
+HR: 3.35
+Finance: 4.65
+IT: 3.60
+Marketing: 4.70
+
+Top Performer:
+Employee Name: Arjun Patel
+Department: Finance
+Rating: 4.9
